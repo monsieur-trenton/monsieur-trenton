@@ -1,8 +1,8 @@
 # John Trenton
 
-**French educator and builder of evidence-centered language-learning tools.**
+**French educator building evidence-informed language-learning infrastructure.**
 
-I teach French and build [Concordance](https://concordancelearn.com), a platform for learners and teachers grounded in demonstrated communication, proficiency growth, and educational judgment.
+I teach French and build [Concordance](https://concordancelearn.com), a language-learning platform for serious, intentional learners and teachers. The project is grounded in demonstrated communication, learner agency, teacher judgment, cultural connection, privacy, and meaningful proficiency rather than completion metrics or engagement loops.
 
 ---
 
@@ -10,25 +10,40 @@ I teach French and build [Concordance](https://concordancelearn.com), a platform
 
 ### [Concordance](https://concordancelearn.com) &nbsp; `active`
 
-Concordance helps learners develop French proficiency through meaningful practice, conversation, speaking, writing, listening, and cultural experiences. It helps teachers understand the evidence behind learner progress without turning an opaque score or an AI system into the educational authority.
+Concordance is an evidence-informed language-learning platform designed to help people become more capable and independent communicators. French is the first implementation, but the longer-term goal is a language-neutral foundation that can support learners across languages, educational settings, and professional contexts.
 
-French is the first implementation. The longer-term direction is a language-neutral foundation that can support additional languages and educational contexts with qualified language and pedagogy collaborators.
+The project does not assume there is one ideal curriculum or machine-predicted path through a language. Learners have different goals and their own pace. Concordance is being built to identify meaningful opportunities from evidence while preserving learner choice and keeping teacher-required work authoritative.
 
-### LAOS — Language Acquisition Operating System
+Language and culture are inseparable. Over time, I want Concordance to draw on different kinds of linguistic and cultural expertise, including educators, linguists, translators, heritage speakers, community members, and younger speakers connected to contemporary usage. Any future work involving endangered or Indigenous languages must be undertaken with the communities involved, not simply about them.
 
-LAOS is the evidence-centered architecture beneath Concordance. Its public educational story is:
+### LAOS — Learner Analysis and Orchestration System
+
+LAOS is the evidence-centered educational reasoning architecture beneath Concordance. At a deliberately high level, its progression is:
 
 ```text
-Learner performance
-→ evidence
-→ learner understanding
-→ framework interpretation
-→ future instructional guidance
+Evidence
+→ Evidence Assertions
+→ Learner State
+→ Framework Interpretation
+→ Recommendations
+→ Individual Learning Opportunities
 ```
 
-The architecture is designed around provenance, reproducibility, bounded AI authority, teacher oversight, and learner agency. Frameworks such as ACTFL and CEFR are interpretations of evidence, not substitutes for the underlying learner record.
+The distinctions are intentional. An observation is not automatically a conclusion about proficiency. A proficiency interpretation is not automatically a recommendation. A recommendation is not a command. When evidence is insufficient, the system should be able to preserve that uncertainty rather than manufacture an answer.
 
-The Recommendation Engine architecture has been accepted. Its runtime implementation is the next engineering phase. The Individual Learner Path is a future learner-facing direction intended to preserve learner choice, learner pace, and teacher guidance rather than prescribe a fixed machine-predicted route.
+Substantial parts of this architecture now exist. The foundations for evidence assertions, canonical learner state, framework projection, recommendation, and the Individual Learner Path have moved from design into implementation. Current work continues to close the ILP architecture and connect this educational intelligence to useful learner experiences without allowing delivery mechanics to redefine educational truth.
+
+ACTFL and CEFR can provide independent perspectives on demonstrated proficiency without becoming the learner record itself. AI can assist with bounded tasks, but it does not become the educational authority. Teachers retain professional judgment and learners retain meaningful agency over their learning.
+
+### Privacy by design
+
+As Concordance becomes more capable of understanding learner evidence, privacy becomes more important, not less.
+
+A principle guiding the architecture is:
+
+> **The fact that Concordance possesses information does not mean every part of Concordance is entitled to use it.**
+
+Writing, speech, recordings, mistakes, and patterns of development can reveal a great deal about a learner. Educational evidence should not quietly become behavioral surveillance, and more data is not automatically better education. This responsibility is especially important when building technology that may be used by children and adolescents.
 
 ### [text-generator](https://github.com/monsieur-trenton/text-generator) &nbsp; `open source`
 
@@ -55,20 +70,27 @@ My work combines classroom teaching, applied language pedagogy, Francophone lite
 
 - Evidence before recommendation
 - Teachers retain educational judgment
-- Learners retain agency and choice
+- Learners retain agency, choice, and their own pace
 - Communication matters more than streaks or screen time
 - AI assists educational work but does not own educational truth
+- ACTFL and CEFR are useful perspectives, not learner identities
+- Language learning should remain connected to living cultures and communities
 - Privacy, accessibility, and affordability are part of responsible design
 
 ---
 
 ## Support the project
 
-Concordance is self-funded and intended to remain accessible to learners and public-school educators. If the project is useful to you, consider [sponsoring development on GitHub](https://github.com/sponsors/monsieur-trenton).
+I build Concordance while teaching full time and raising a young family. My goal is to keep serious language-learning tools broadly accessible while making the project sustainable enough to support continued development, infrastructure, and eventually the educators, language specialists, and community contributors whose expertise can help it grow.
+
+Individual sponsorship, institutional partnerships, and research support can help make that possible without giving funders authority over educational conclusions or learner data.
+
+If the project is useful to you or its mission resonates with you, consider [sponsoring development on GitHub](https://github.com/sponsors/monsieur-trenton) or following the public [Concordance repository](https://github.com/monsieur-trenton/concordance).
 
 ---
 
 ## Get in touch
 
-- **Site:** [concordancelearn.com](https://concordancelearn.com)
+- **Concordance:** [concordancelearn.com](https://concordancelearn.com)
+- **Public project:** [github.com/monsieur-trenton/concordance](https://github.com/monsieur-trenton/concordance)
 - **LinkedIn:** [linkedin.com/in/john-trenton](https://www.linkedin.com/in/john-trenton)
